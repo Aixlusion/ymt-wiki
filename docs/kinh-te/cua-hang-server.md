@@ -1,21 +1,8 @@
-# Cửa Hàng Hệ Thống (Server Shop)
+# Cửa Hàng Thị Trấn
 
-Cửa hàng hệ thống cho phép bạn mua các vật phẩm cần thiết (nông sản, vật liệu xây dựng, công cụ...) và bán lại nông sản, khoáng sản thu hoạch được để kiếm tiền.
+Gõ `/shop` để mở cửa hàng.
 
----
+- **10/11 danh mục chỉ bán ra (Buy-Only):** Khối xây dựng, nhu yếu phẩm, nông sản, đồ trang trí... giúp bạn mua nhanh vật liệu mà không tạo vòng lặp farm tiền.
+- **Danh mục Quặng (Ores):** Thu mua 18 loại khoáng sản đào tự nhiên. Giá thay đổi theo lượng bán và có giới hạn bán mỗi ngày cho từng người chơi.
 
-## Mở Cửa Hàng
-
-* **Mở menu mua bán:**
-  ```text
-  /shop
-  ```
-
----
-
-## Thao Tác Mua & Bán
-
-1. Sau khi gõ `/shop`, giao diện danh mục vật phẩm sẽ xuất hiện.
-2. Chọn danh mục tương ứng (Ví dụ: Nông sản, Khoáng sản, Vật liệu xây dựng...).
-3. **Mua vật phẩm:** Click chuột trái vào vật phẩm muốn mua và chọn số lượng.
-4. **Bán vật phẩm:** Click chuột phải vào vật phẩm hoặc dùng tính năng bán nhanh trong giao diện shop để bán vật phẩm từ kho đồ cá nhân.
+Đồ hiếm, trang bị rèn, đá cường hóa hay ngọc nên đem bán trên `/ah` hoặc rương cá nhân để giao dịch trực tiếp với người chơi khác.

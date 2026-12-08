@@ -1,27 +1,12 @@
-# Balo Cá Nhân
+# Kho Đồ Cá Nhân
 
-Balo cá nhân giúp bạn mang theo nhiều vật phẩm hơn trong các chuyến thám hiểm sinh tồn mà không lo bị đầy kho đồ.
+Kho đồ cá nhân giữ vật phẩm an toàn ở mọi nơi và không bị rơi khi bạn chết. Gõ `/bp` (hoặc `/backpack`, `/vault`) để mở.
 
----
+Số lượng kho tăng theo hạng và mốc ủng hộ:
 
-## Dung Lượng Balo
+- **Newbie:** 0 kho (làm xong Nhiệm Vụ Tân Thủ là mở ngay kho đầu tiên).
+- **Member:** 1 kho.
+- **Pro / VIP / Elite:** 2 / 3 / 5 kho.
+- **Donator (5 mốc 50 đến 300):** Mở thêm 1 kho cho mỗi mốc (kho #6 đến kho #10), cộng dồn với các hạng khác.
 
-* Tất cả người chơi trên server đều sở hữu **kích thước balo cố định 4x9 (36 ô chứa)** ngay từ khi bắt đầu.
-* Dung lượng balo là đồng nhất cho tất cả người chơi trên server, không phân chia tier hay thứ hạng.
-
----
-
-## Lệnh Sử Dụng
-
-* **Mở balo cá nhân:**
-  ```text
-  /backpack
-  ```
-  *(Hoặc lệnh rút gọn:* `/bp`*)*
-
-* **Xem danh sách lệnh trợ giúp:**
-  ```text
-  /backpack help
-  ```
-
-> **Lưu ý an toàn:** Các vật phẩm nằm trong balo cá nhân được bảo vệ an toàn và không bị rơi ra ngoài ngay cả khi bạn tử vong.
+Xem chi tiết quyền lợi và cách nâng hạng trong `/rank`.

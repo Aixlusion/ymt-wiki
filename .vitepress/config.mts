@@ -1,21 +1,20 @@
 import { defineConfig } from 'vitepress'
 
-// https://vitepress.dev/reference/site-config
 export default defineConfig({
   title: "Yamateeee Wiki",
-  description: "Wiki Hướng Dẫn Dành Cho Thị Trấn Yamateeee",
+  description: "Cẩm Nang Sinh Tồn & Phiêu Lưu Tại Thị Trấn Yamateeee",
   srcDir: 'docs',
+  lang: 'vi-VN',
   themeConfig: {
-    // https://vitepress.dev/reference/default-theme-config
     nav: [
       { text: 'Trang Chủ', link: '/' },
       { text: 'Bắt Đầu', link: '/bat-dau/' },
-      { text: 'Kinh Tế', link: '/kinh-te/' },
-      { text: 'Bảo Vệ Tài Sản', link: '/bao-ve-tai-san/' },
+      { text: 'RPG & Lò Rèn', link: '/rpg/' },
+      { text: 'Kinh Tế & Rank', link: '/kinh-te/' },
       { text: 'Gameplay', link: '/gameplay/' },
-      { text: 'Giao Tiếp', link: '/giao-tiep/' },
+      { text: 'Bảo Vệ Đất', link: '/bao-ve-tai-san/' },
       { text: 'Bedrock', link: '/bedrock/' },
-      { text: 'Quy Định & Tiện Ích', link: '/quy-dinh/' }
+      { text: 'Quy Định', link: '/quy-dinh/' }
     ],
 
     sidebar: {
@@ -23,22 +22,33 @@ export default defineConfig({
         {
           text: 'Bắt Đầu',
           items: [
-            { text: 'Tổng Quan', link: '/bat-dau/' },
+            { text: 'Tổng Quan & Nhiệm Vụ Tân Thủ', link: '/bat-dau/' },
             { text: 'Đăng Nhập & Tài Khoản', link: '/bat-dau/dang-nhap' },
             { text: 'Lệnh Cơ Bản & Di Chuyển', link: '/bat-dau/lenh-co-ban' },
             { text: 'Thay Đổi Skin', link: '/bat-dau/thay-doi-skin' }
           ]
         }
       ],
+      '/rpg/': [
+        {
+          text: 'Hệ Thống RPG & Lò Rèn',
+          items: [
+            { text: 'Tổng Quan Tiến Trình RPG', link: '/rpg/' },
+            { text: 'Trang Bị Cerralum', link: '/rpg/cerralum' },
+            { text: 'Lò Rèn (/thoren)', link: '/rpg/lo-ren' },
+            { text: 'Kỹ Năng & Chỉ Số', link: '/rpg/ky-nang' }
+          ]
+        }
+      ],
       '/kinh-te/': [
         {
-          text: 'Kinh Tế & Dịch Chuyển',
+          text: 'Kinh Tế, Nghề & Rank',
           items: [
-            { text: 'Tổng Quan', link: '/kinh-te/' },
-            { text: 'Ví Tiền & Chuyển Tiền', link: '/kinh-te/tien-te-giao-dich' },
-            { text: 'Cửa Hàng Hệ Thống', link: '/kinh-te/cua-hang-server' },
-            { text: 'Cửa Hàng Rương Cá Nhân', link: '/kinh-te/cua-hang-ruong' },
-            { text: 'Chợ Đấu Giá', link: '/kinh-te/cho-dau-gia' },
+            { text: 'Tổng Quan Kinh Tế', link: '/kinh-te/' },
+            { text: 'Tiền Tệ & Giao Dịch', link: '/kinh-te/tien-te-giao-dich' },
+            { text: 'Hệ Thống Rank & Astrelle', link: '/kinh-te/rank-va-astrelle' },
+            { text: 'Hệ Thống Nghề Nghiệp', link: '/kinh-te/nghe-nghiep' },
+            { text: 'Giao Thương, Chợ & Cửa Hàng', link: '/kinh-te/giao-thuong' },
             { text: 'Dịch Chuyển Sinh Tồn', link: '/kinh-te/dich-chuyen-sinh-ton' }
           ]
         }
@@ -48,7 +58,7 @@ export default defineConfig({
           text: 'Bảo Vệ Tài Sản',
           items: [
             { text: 'Tổng Quan', link: '/bao-ve-tai-san/' },
-            { text: 'Tạo & Quản Lý Claim Đất', link: '/bao-ve-tai-san/tao-claim-dat' },
+            { text: 'Tạo & Quản Lý Vùng Đất', link: '/bao-ve-tai-san/tao-claim-dat' },
             { text: 'Phân Quyền Người Chơi', link: '/bao-ve-tai-san/phan-quuyen-tin-thuong' },
             { text: 'Soi Nhật Ký Tương Tác', link: '/bao-ve-tai-san/nhat-ky-kiem-tra' }
           ]
@@ -56,13 +66,13 @@ export default defineConfig({
       ],
       '/gameplay/': [
         {
-          text: 'Gameplay & Tiện Ích',
+          text: 'Gameplay & Hoạt Động',
           items: [
             { text: 'Tổng Quan', link: '/gameplay/' },
-            { text: 'Balo Cá Nhân', link: '/gameplay/ba-lo-ca-nhan' },
-            { text: 'Đào Quặng Hàng Loạt', link: '/gameplay/dao-quang-theo-chum' },
-            { text: 'Câu Cá Giải Đấu', link: '/gameplay/cau-ca-giai-dau' },
-            { text: 'Giao Dịch Dân Làng & Công Thức', link: '/gameplay/giao-dich-dan-lang' }
+            { text: 'Kho Đồ Cá Nhân (/bp)', link: '/gameplay/ba-lo-ca-nhan' },
+            { text: 'Câu Cá & Nhật Ký Loài Cá', link: '/gameplay/cau-ca-giai-dau' },
+            { text: 'Đào Quặng & Chặt Cây Hàng Loạt', link: '/gameplay/dao-quang-theo-chum' },
+            { text: 'Công Thức Chế Tạo & Dân Làng', link: '/gameplay/giao-dich-dan-lang' }
           ]
         }
       ],
@@ -87,20 +97,28 @@ export default defineConfig({
       ],
       '/quy-dinh/': [
         {
-          text: 'Quy Định & Tiện Ích Khác',
+          text: 'Quy Định & Tiện Ích',
           items: [
             { text: 'Tổng Quan', link: '/quy-dinh/' },
             { text: 'Luật Bảo Vệ Thị Trấn', link: '/quy-dinh/luat-server' },
-            { text: 'Hệ Thống Chống Gian Lận', link: '/quy-dinh/chong-gian-lan' },
+            { text: 'Hệ Thống Bảo Vệ Công Bằng', link: '/quy-dinh/chong-gian-lan' },
             { text: 'Giao Dịch, Đội Nhóm & Tư Thế', link: '/quy-dinh/giao-dich-doi-nhom-tien-ich' }
           ]
         }
       ]
     },
 
-    socialLinks: [
-      { icon: 'github', link: 'https://github.com/' }
-    ]
+    search: {
+      provider: 'local'
+    },
+
+    outline: {
+      label: 'Mục lục'
+    },
+
+    docFooter: {
+      prev: 'Trang trước',
+      next: 'Trang tiếp theo'
+    }
   }
 })
-

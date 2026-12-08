@@ -1,16 +1,5 @@
-# Đào Quặng Hàng Loạt
+# Đào Quặng & Chặt Cây Hàng Loạt
 
-Tính năng đào theo chùm giúp tiết kiệm thời gian khi khai thác các mỏ quặng lớn hoặc chặt cây.
+Bạn có thể đào cả mạch quặng hoặc chặt đổ nguyên thân cây trong một lần đập để lấy tài nguyên xây dựng nhanh hơn.
 
----
-
-## Thao Tác Khai Thác
-
-1. **Mặc định tự động khai thác hàng loạt:**
-   * Cầm cúp hoặc rìu phù hợp trên tay.
-   * Đập vào 1 khối quặng (Than, Sắt, Vàng, Kim Cương...) hoặc cây, toàn bộ các khối nối liền nhau sẽ tự động được khai thác cùng lúc.
-
-2. **Tắt tạm thời tính năng đào hàng loạt:**
-   * Nếu bạn chỉ muốn đào **1 khối duy nhất** mà không phá cả chùm, hãy **giữ phím Shift (Sneak)** trong lúc đập khối.
-
-> **Lưu ý:** Khai thác hàng loạt sẽ tiêu tốn độ bền của dụng cụ tương ứng với số lượng khối bị phá hủy.
+Lưu ý: các khối vỡ theo dây chuyền sẽ không cộng tiền nghề (`/jobs`) và kinh nghiệm kỹ năng (`/skills`). Nếu đang cày cấp nghề hoặc kỹ năng, hãy đào từng khối bình thường.

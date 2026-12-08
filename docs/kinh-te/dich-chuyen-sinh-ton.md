@@ -1,21 +1,11 @@
-# Dịch Chuyển Ngẫu Nhiên (RTP)
+# Dịch Chuyển Sinh Tồn
 
-Để tìm kiếm các khu vực hoang sơ chưa có người xây dựng hoặc khai thác khoáng sản, bạn có thể sử dụng tính năng dịch chuyển ngẫu nhiên.
-
----
-
-## Lệnh Dịch Chuyển Ngẫu Nhiên
-
-* **Dịch chuyển ra vùng sinh tồn hoang dã:**
-  ```text
-  /rtp
-  ```
-  *(Hoặc lệnh:* `/wild`*)*
-
----
-
-## Mẹo Sinh Tồn
-
-1. Sau khi gõ lệnh `/rtp`, hệ thống sẽ tự động tìm kiếm một tọa độ an toàn ngẫu nhiên ngoài thế giới sinh tồn và dịch chuyển bạn tới đó.
-2. Đảm bảo bạn đã chuẩn bị sẵn thức ăn và công cụ sinh tồn trước khi dịch chuyển.
-3. Khi tìm được vị trí ưng ý, hãy nhớ đặt điểm nhà (`/sethome <tên-nhà>`) hoặc tạo vùng bảo vệ đất để tránh bị mất vị trí.
+| Lệnh | Chức Năng | Chi Phí |
+| :--- | :--- | :--- |
+| `/sethome <tên>` | Lưu điểm về nhà (số lượng tùy hạng) | Miễn phí |
+| `/home <tên>` | Về điểm đã lưu | Miễn phí |
+| `/back` | Quay lại vị trí cũ hoặc chỗ vừa chết | $25 (miễn phí với Elite và Donator mốc 150) |
+| `/tpa <tên>` | Xin dịch chuyển tới người chơi khác | $10 |
+| `/warp <tên>` | Tới khu vực công cộng | $10 |
+| `/rtp` | Dịch chuyển ngẫu nhiên ra vùng đất mới | Miễn phí (có hồi chiêu) |
+| `/spawn` | Về khu trung tâm | Miễn phí |

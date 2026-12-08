@@ -37,4 +37,4 @@ Tạo claim giúp bạn bảo vệ khu vực sinh tồn. Khi đất đã đượ
   /abandonallclaims
   ```
 
-> **Mẹo:** Số lượng khối claim (claim blocks) của bạn sẽ tự động tăng theo thời gian bạn chơi trên server.
+> **Mẹo:** Số khối bảo vệ đất tăng dần theo thời gian chơi. Nếu cần thêm nhanh, gõ `/buyclaimblocks <số_lượng>` với giá $2/khối (khối đã mua không bán lại được).

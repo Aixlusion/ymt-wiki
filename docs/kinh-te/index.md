@@ -1,13 +1,14 @@
-# Hệ Thống Kinh Tế & Dịch Chuyển Sinh Tồn
+# Tổng Quan Kinh Tế
 
-Hệ thống kinh tế giúp người chơi mua bán vật phẩm, giao dịch tiền tệ và phát triển tài sản trong quá trình sinh tồn.
+Thị trấn có 2 loại tiền:
 
----
+- **Tiền mặt ($):** Kiếm từ nghề (`/jobs`), câu cá (`/emf`), bán quặng (`/shop`) và giao dịch với người chơi khác. Dùng để mua đồ, rèn trang bị tại `/thoren`, mua đất bảo vệ và dịch chuyển. Người chơi mới có sẵn $100.
+- **Astrelle (✴):** Điểm ủng hộ dùng để mua các gói Rank tiện ích trong `/rank` và đồ trang trí.
 
-## Các Tính Năng Kinh Tế Chính
+## Các mục chính
 
-- **[Ví Tiền & Giao Dịch](./tien-te-giao-dich.md)**: Kiểm tra số dư tài khoản và chuyển tiền cho người chơi khác.
-- **[Cửa Hàng Hệ Thống](./cua-hang-server.md)**: Mua bán các nhu yếu phẩm và khoáng sản trực tiếp với server qua giao diện GUI.
-- **[Cửa Hàng Rương Cá Nhân](./cua-hang-ruong.md)**: Đặt rương bán đồ tự động tại nhà hoặc shop cá nhân của bạn.
-- **[Chợ Đấu Giá](./cho-dau-gia.md)**: Đăng bán vật phẩm trên chợ chung toàn server để người chơi khác mua lại.
-- **[Dịch Chuyển Sinh Tồn](./dich-chuyen-sinh-ton.md)**: Dịch chuyển ngẫu nhiên ra các vùng đất xa để khai thác tài nguyên và xây dựng base.
+- [Tiền Tệ & Giao Dịch](./tien-te-giao-dich.md): Xem ví, chuyển tiền và trao đổi đồ trực tiếp.
+- [Hệ Thống Rank & Astrelle](./rank-va-astrelle.md): Quyền lợi từng hạng, mốc ủng hộ và cách mua tại `/rank`.
+- [Hệ Thống Nghề Nghiệp](./nghe-nghiep.md): 12 nghề sinh tồn và giới hạn thu nhập theo giờ.
+- [Giao Thương, Chợ & Cửa Hàng](./giao-thuong.md): So sánh và hướng dẫn dùng `/shop`, `/ah` và rương bán đồ cá nhân.
+- [Dịch Chuyển Sinh Tồn](./dich-chuyen-sinh-ton.md): Biểu phí `/home`, `/back`, `/tpa`, `/warp` và `/rtp`.

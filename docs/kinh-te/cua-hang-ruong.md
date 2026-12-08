@@ -1,25 +1,16 @@
 # Cửa Hàng Rương Cá Nhân
 
-Bạn có thể tự tạo cửa hàng bằng rương ngay tại khu vực sinh tồn hoặc chợ cá nhân để bán vật phẩm cho những người chơi khác.
+Bạn có thể đặt rương bán hoặc thu mua đồ tự động ngay tại nhà.
 
----
+## Cách Tạo
 
-## Cách Tạo Cửa Hàng Rương
+1. Đặt 1 chiếc rương và bỏ đồ cần bán vào trong.
+2. Cầm món đồ mẫu trên tay, nhấp chuột trái vào rương.
+3. Gõ giá bán cho mỗi đơn vị vào khung chat.
 
-1. Đặt một chiếc rương (hoặc thùng gỗ) tại vị trí bạn muốn làm shop.
-2. Cầm vật phẩm bạn muốn bán trên tay chính.
-3. Nhìn vào rương và gõ lệnh:
-   ```text
-   /cshop create <giá-bán>
-   ```
-   *(Hoặc lệnh:* `/qs create <giá-bán>`*)*  
-   *Ví dụ:* `/cshop create 100` (đặt giá 100$ cho mỗi vật phẩm)
-4. Cho thêm vật phẩm đó vào trong rương để làm hàng tồn kho.
+## Phí & Giới Hạn
 
----
-
-## Mua & Bán Vật Phẩm Tại Rương
-
-* **Mua hàng:** Người mua chỉ cần nhấp chuột vào rương shop của người khác, sau đó nhập số lượng muốn mua trong ô chat hoặc giao diện.
-* **Thay đổi giá bán:** Nhìn vào rương shop của bạn và gõ `/cshop price <giá-mới>` (hoặc `/qs price <giá-mới>`).
-* **Xóa shop:** Đập vỡ rương shop của bạn để hủy cửa hàng.
+- Phí tạo cửa hàng mới: $150.
+- Phí đổi giá: $25.
+- Thuế giao dịch lũy tiến từ 2% đến 18% tùy giá trị đơn hàng.
+- Số rương bán tối đa phụ thuộc hạng: Newbie 1, Member 2, Pro 4, VIP 6, Elite 10.
